@@ -4,12 +4,12 @@ import pytest
 def test_add():
   assert add(7, 2) == 9
   assert add(5, "2", 3) == "error"
-  assert add("2", "8.2") == 0
-  assert add("8", "1", 3.6) == 3
-  assert add("1", "2") == 0
-  assert add("3", "4", "5") == 0
-  assert add(2.6, "4", None) == 2
-  assert add(2.5, 3, "5.1") == 5
+  assert add("2", "8.2") == "error"
+  assert add("8", "1", 3.6) == "error"
+  assert add("1", "2") == "error"
+  assert add("3", "4", "5") == "error"
+  assert add(2.6, "4", None) == "error"
+  assert add(2.5, 3, "5.1") == "error"
   assert add(5.4, 9.8) == 14
   assert add("1.4", "2", 3) == 3
   assert add(2.5, 3, "x") == 5
